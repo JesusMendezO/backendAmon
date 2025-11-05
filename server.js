@@ -47,15 +47,15 @@ const pool = mariadb.createPool({
 });
 
 // Verificación al iniciar
-pool.getConnection()
-  .then(async (conn) => {
-    const rows = await conn.query('SELECT DATABASE() AS db');
-    console.log('✅ Conexión OK a DB:', rows[0].db);
-    conn.release();
-  })
-  .catch((err) => {
-    console.error('❌ Error de conexión a DB:', err.message);
-  });
+//pool.getConnection()
+  //.then(async (conn) => {
+   // const rows = await conn.query('SELECT DATABASE() AS db');
+    //console.log('✅ Conexión OK a DB:', rows[0].db);
+    //conn.release();
+  //})
+ // .catch((err) => {
+  //  console.error('❌ Error de conexión a DB:', err.message);
+  //});
 
 async function getConnection() {
   return pool.getConnection();
