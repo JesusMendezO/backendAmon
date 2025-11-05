@@ -1,11 +1,15 @@
 {
     "name": "flujo-caja-api",
     "version": "1.0.0",
-    "type": "commonjs",
+    "description": "API Flujo de Caja - Express + MariaDB (Railway) desplegado en Render",
     "main": "server.js",
+    "type": "commonjs",
     "scripts": {
       "start": "node server.js",
-      "render-build": "echo 'no build step'"
+      "render-build": "echo \"no build step\""
+    },
+    "engines": {
+      "node": ">=18.x"
     },
     "dependencies": {
       "cors": "^2.8.5",
@@ -13,4 +17,5 @@
       "mariadb": "^3.2.3"
     }
   }
+  
   
